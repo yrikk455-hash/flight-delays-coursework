@@ -1,0 +1,13 @@
+{
+  "source_page": "https://rosap.ntl.bts.gov/view/dot/58890",
+  "download_url": "https://rosap.ntl.bts.gov/view/dot/58890/dot_58890_DS2.zip",
+  "source_archive_sha256": "53abdae02a9b3ea9be9cf8518a5b2ff322c63bbdda004087ad7ffc566af67235",
+  "source_csv": "Aviation_Support_Tables_and_Documentation/Support_Tables/Av_Supp_T_MASTER_CORD_20211207.csv",
+  "source_csv_sha256": "3056a86eba63dbb7538b5793c3317c630b8bd0a3eae0dedc4c85879a51c5b7d3",
+  "retrieved_date": "2026-11-28",
+  "mapping_period": "2015-10-01 to 2015-10-31 inclusive",
+  "method": "Keep historical rows whose date intervals overlap October 2015. Keep three-character airport codes. Group by AIRPORT_ID and emit one row only when there is exactly one distinct airport code. Display name and city are taken from the latest applicable row. No guessed or fuzzy matches. Missing required IDs cause the validation script to stop.",
+  "mapping_rows": 6185,
+  "ambiguous_ids_omitted": [],
+  "mapping_csv_sha256": "73f5f229e6741562b2b06372f47a2f78ba2052ceec81ada3a927e8cad6d352d4"
+}
